@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Illustration — SOMMEILT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-category="illustration">
+    <div class="bg-video-wrap" aria-hidden="true">
+      <video class="bg-video" autoplay loop muted playsinline>
+        <source src="assets/video/Background.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a class="nav-link" href="index.html#home">HOME</a>
+        <a class="nav-link is-active" href="index.html#works">WORKS</a>
+        <a class="nav-link" href="index.html#about">ABOUT ME</a>
+        <a
+          class="nav-ig"
+          href="https://www.instagram.com/sommeillt/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram @sommeillt"
+          title="@sommeillt on Instagram"
+        >
+          <img src="assets/homepage/IGLogo.png" alt="Instagram" />
+        </a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <div class="blur-surface blur-surface--full">
+        <div class="section-inner">
+          <div class="section-header-row">
+            <div>
+              <h1 class="eyebrow">WORKS</h1>
+              <p id="categorySubtitle" class="section-sub">
+                Illustration | Concept Art, Environment &amp; Character Sheet
+              </p>
+            </div>
+            <a class="back-inline-link" href="index.html#works">&larr; Back to Works</a>
+          </div>
+
+          <div id="worksGrid" class="works-grid"></div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; sommeilt All rights reserved.</p>
+    </footer>
+
+    <script src="js/works-data.js"></script>
+    <script src="js/category.js"></script>
+  </body>
+</html>

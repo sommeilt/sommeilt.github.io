@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SOMMEILT — Illustration, 3D &amp; Interactive Media</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="bg-video-wrap" aria-hidden="true">
+      <video class="bg-video" autoplay loop muted playsinline>
+        <source src="assets/video/Background.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <header class="site-header">
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a class="nav-link is-active" href="#home" data-section="home">HOME</a>
+        <a class="nav-link" href="#works" data-section="works">WORKS</a>
+        <a class="nav-link" href="#about" data-section="about">ABOUT ME</a>
+        <a
+          class="nav-ig"
+          href="https://www.instagram.com/sommeillt/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram @sommeillt"
+          title="@sommeillt on Instagram"
+        >
+          <img src="assets/homepage/IGLogo.png" alt="Instagram" />
+        </a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section id="home" class="hero-section">
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="brand-name">SOMMEILT</span> &bull; Illustration, 3D &amp; Interactive Media
+          </h1>
+          <p class="hero-subtitle">Welcome to my miniature garden of works!</p>
+        </div>
+
+        <a class="scroll-cue" href="#works" aria-label="Scroll to Works">
+          <span>Works</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M6 9l6 6 6-6" />
+          </svg>
+        </a>
+      </section>
+
+      <div class="blur-surface">
+        <div class="desktop2-wrap">
+          <section id="works" class="section-block">
+            <div class="section-inner">
+              <div class="section-header-row">
+                <div>
+                  <h2 class="eyebrow">WORKS</h2>
+                  <p class="section-sub">List of projects</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-wrapper">
+              <div id="carouselStage" class="carousel-stage" aria-label="Project categories carousel"></div>
+
+              <div class="carousel-nav">
+                <button id="carouselPrev" class="carousel-arrow" type="button" aria-label="Previous category">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M15 18l-6-6 6-6" />
+                  </svg>
+                </button>
+                <div id="carouselDots" class="carousel-dots"></div>
+                <button id="carouselNext" class="carousel-arrow" type="button" aria-label="Next category">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                    <path d="M9 18l6-6-6-6" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <section id="about" class="section-block">
+            <div class="section-inner">
+              <div class="section-header-row">
+                <div>
+                  <h2 class="eyebrow">About Me</h2>
+                  <p class="section-sub">Information &amp; Details</p>
+                </div>
+              </div>
+
+              <div class="about-profile">
+                <img
+                  class="about-avatar"
+                  src="assets/homepage/LogoSommeilt.png"
+                  alt="Sommeilt character avatar"
+                />
+                <div class="about-intro">
+                  <h3>SOMMEILT</h3>
+                  <p>
+                    I'm a student creator exploring the world of illustration and 3D while
+                    studying Interactive Design at Bunda Mulia University.
+                  </p>
+                  <div class="contact-links">
+                    <a class="contact-link" href="mailto:itsmcjuan@gmail.com">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="M3 7l9 6 9-6" />
+                      </svg>
+                      <span>itsmcjuan@gmail.com</span>
+                    </a>
+                    <a
+                      class="contact-link"
+                      href="https://www.instagram.com/sommeillt/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                      </svg>
+                      <span>@sommeillt</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <hr class="section-divider" />
+
+              <div class="about-columns">
+                <div class="about-col">
+                  <h4>Collab Works &amp; Experience</h4>
+                  <ul class="about-list">
+                    <li>Lead Animator of a short animation titled “Si Polos yang Ingin Dicintai”.</li>
+                    <li>UX Designer of Dibordirin Studio.</li>
+                    <li>Participated in a game jam as an Artist for “Angyy the Rock” and “Zipo the Zip File”.</li>
+                    <li>Designed “Questioned?”, a card game that strengthens connection between friends.</li>
+                  </ul>
+                </div>
+
+                <div class="about-col">
+                  <h4>Irrelevant Information</h4>
+                  <ul class="about-list">
+                    <li>I speak Bahasa, English, and German.</li>
+                    <li>My favorite game is Xenoblade Chronicles 3.</li>
+                    <li>
+                      The name “SOMMEILT” is a word play of sommeil = sleep (in french) and the
+                      letter “t” which stands for tea.
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="tools-block">
+                <h4>Tools Used</h4>
+                <div class="tools-row">
+                  <div class="tool-item">
+                    <img src="assets/homepage/VSCodeLogo.png" alt="Visual Studio Code" />
+                    <span>VS Code</span>
+                  </div>
+                  <div class="tool-item">
+                    <img src="assets/homepage/UnityLogo.png" alt="Unity" />
+                    <span>Unity</span>
+                  </div>
+                  <div class="tool-item">
+                    <img src="assets/homepage/KritaLogo.png" alt="Krita" />
+                    <span>Krita</span>
+                  </div>
+                  <div class="tool-item tool-item--blender">
+                    <img src="assets/homepage/BlenderLogo.png" alt="Blender" />
+                    <span>Blender</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; sommeilt All rights reserved.</p>
+    </footer>
+
+    <script src="js/works-data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
